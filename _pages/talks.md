@@ -57,7 +57,7 @@ Mentioned as an expert on electoral law.
 ### Studying at Oxford University
 
 **1. [Právo21: Pozdrav z Oxfordu (ft. Vendula Kolařík Mezeiová & Gor Vartazaryan)](https://pravo21.cz/podcasty/pozdrav-z-oxfordu-ft-vendula-kolarik-mezeiova-gor-vartazaryan)**
-*Podcast*
+*Podcast (Czech Version)*
 
 **2. [Jak vypadá na Oxfordu výzkumný MPhil v sociálně-právním oboru?](https://czexpats.org/clanek/gor-vartazaryan-jak-vypada-na-oxfordu-vyzkumny-mphil-v-socialne-pravnim-oboru/)**
 *Czexpats (Czech version)*
