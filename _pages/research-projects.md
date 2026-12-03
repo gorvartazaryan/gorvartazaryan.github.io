@@ -70,7 +70,7 @@ nav_order: 4
 **Related outputs:**
 
 * [Prezident republiky na jednáních Parlamentu, vlády a Bezpečnostní rady státu v teorii a praxi](https://www.researchgate.net/publication/404721885_Prezident_republiky_na_jednanich_Parlamentu_vlady_a_Bezpecnostni_rady_statu_v_teorii_a_praxi)
-* work in progress
+* [From Attendance to Influence: Participation Rights and Presidential Activism in the Czech Republic](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7204778)
 
 ---
 
