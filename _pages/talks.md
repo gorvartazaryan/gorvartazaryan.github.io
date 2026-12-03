@@ -56,18 +56,21 @@ Mentioned as an expert on electoral law.
 
 ### Studying at Oxford University
 
-**1. [Jak vypadá na Oxfordu výzkumný MPhil v sociálně-právním oboru?](https://czexpats.org/clanek/gor-vartazaryan-jak-vypada-na-oxfordu-vyzkumny-mphil-v-socialne-pravnim-oboru/)**
+**1. [Právo21: Pozdrav z Oxfordu (ft. Vendula Kolařík Mezeiová & Gor Vartazaryan)](https://pravo21.cz/podcasty/pozdrav-z-oxfordu-ft-vendula-kolarik-mezeiova-gor-vartazaryan)**
+*Podcast*
+
+**2. [Jak vypadá na Oxfordu výzkumný MPhil v sociálně-právním oboru?](https://czexpats.org/clanek/gor-vartazaryan-jak-vypada-na-oxfordu-vyzkumny-mphil-v-socialne-pravnim-oboru/)**
 *Czexpats (Czech version)*
 
-**2. [What Is It Like to Do a Research MPhil in Socio-Legal Studies at Oxford?](https://czexpats.org/en/clanek/what-is-it-like-to-do-a-research-mphil-in-socio-legal-studies-like-at-oxford/)**
+**3. [What Is It Like to Do a Research MPhil in Socio-Legal Studies at Oxford?](https://czexpats.org/en/clanek/what-is-it-like-to-do-a-research-mphil-in-socio-legal-studies-like-at-oxford/)**
 *Czexpats (English version)*
 
-**3. [Nejtěžší bylo zařídit financování, říká o studiu na Oxfordu doktorand Gor Vartazaryan](https://www.prf.cuni.cz/aktuality/nejtezsi-bylo-zaridit-finacovani-rika-o-studiu-na-oxfordu-doktorand-gor-vartazaryan)**
+**4. [Nejtěžší bylo zařídit financování, říká o studiu na Oxfordu doktorand Gor Vartazaryan](https://www.prf.cuni.cz/aktuality/nejtezsi-bylo-zaridit-finacovani-rika-o-studiu-na-oxfordu-doktorand-gor-vartazaryan)**
 *Charles University Faculty of Law (Czech version)*
 
-**4. [The Hardest Part About Studying at Oxford Was Getting Funding](https://www.prf.cuni.cz/en/news/hardest-part-about-studying-oxford-was-getting-funding-says-phd-student-gor-vartazaryan)**
+**5. [The Hardest Part About Studying at Oxford Was Getting Funding](https://www.prf.cuni.cz/en/news/hardest-part-about-studying-oxford-was-getting-funding-says-phd-student-gor-vartazaryan)**
 *Charles University Faculty of Law (English version)*
 
-**5. [PF UK: O studiu na Oxfordu s Gorem Vartazaryanem](https://www.youtube.com/watch?v=UV30hDI9vvA)**
+**6. [PF UK: O studiu na Oxfordu s Gorem Vartazaryanem](https://www.youtube.com/watch?v=UV30hDI9vvA)**
 *Video interview*
 
